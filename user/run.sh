@@ -103,9 +103,7 @@ install_layer "accel"
 install_layer "kz"
 install_layer "mam"
 install_layer "sql_mm"
-install_layer "ccvar"
 install_layer "cleaner"
-install_layer "listfix"
 install_layer "gamefix"
 install_layer "fkzapi"
 install_layer "cs2admin"
@@ -127,7 +125,6 @@ KZ addons/cs2kz/bin/linuxsteamrt64/cs2kz
 CLEANER addons/cleanercs2/cleanercs2
 SQLMM addons/sql_mm/bin/linuxsteamrt64/sql_mm
 MAM addons/multiaddonmanager/bin/multiaddonmanager
-LISTFIX addons/serverlistplayersfix_mm/bin/linuxsteamrt64/serverlistplayersfix_mm
 FKZ addons/fkz-api/bin/linuxsteamrt64/fkz-api
 MENU addons/cs2menus/bin/linuxsteamrt64/cs2menus
 ADMIN addons/cs2admin/bin/linuxsteamrt64/cs2admin
