@@ -236,6 +236,7 @@ modify_config "$cfg" "user" "$DB_USER"
 modify_config "$cfg" "pass" "$DB_PASS"
 modify_config "$cfg" "database" "$GL_DB_NAME"
 modify_config "$cfg" "apiKey" "$CS2KZ_APIKEY"
+modify_config "$cfg" "auth" "$REPLAY_STORE_APIKEY"
 
 cfg="$server_dir/game/csgo/cfg/cs2rtv/core.cfg"
 modify_config "$cfg" "SteamApiKey" "$WS_APIKEY"
